@@ -1,0 +1,158 @@
+<?php
+// --- SEO METADATA FOR THE HOMEPAGE ---
+$page_title = "Adept Training Center | Professional Courses for Career Growth";
+$page_meta_description = "Advance your career with Adept Training Center. We offer expert-led online and onsite courses in Project Management, Data Science, HR, Leadership, and more.";
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Metadata -->
+    <title><?= htmlspecialchars($page_title) ?></title>
+    <meta name="description" content="<?= htmlspecialchars($page_meta_description) ?>">
+    <link rel="canonical" href="https://www.adepteliteconsulting.com/">
+    <!-- Add your other meta tags (OG, Twitter, Favicons) here -->
+    <link rel="icon" href="/images/favicon/favicon.ico" sizes="any">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- ** THE ONLY CSS FILE YOU NEED ** -->
+    <link rel="stylesheet" href="css/main2.css"> 
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/27ae433552.js" crossorigin="anonymous" async></script>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader"><div class="spinner"></div></div>
+
+    <!-- Header (included from a separate file) -->
+    <?php require __DIR__ . "/include/header1.php"; ?>
+
+    <main class="homepage">
+        <!-- ======================================= -->
+        <!-- 1. HERO SLIDER SECTION (New Classes)  -->
+        <!-- ======================================= -->
+        <section class="hp-hero" id="hp-hero-slider" aria-label="Featured Training Programs">
+            <div class="hp-hero__wrapper">
+                <!-- SLIDE 1: Project Management -->
+                <div class="hp-hero__slide" data-slide-index="0">
+                    <div class="hp-hero__slide-content">
+                        <div class="hp-hero__image-half"><div class="hp-hero__background" style="background-image: url('/Infodata/Adept_Training_Bootcamp001-medium.jpg');"></div></div>
+                        <div class="hp-hero__text-half">
+                            <div class="hp-hero__text-inner">
+                                <span class="hp-hero__eyebrow">Project Management</span>
+                                <h2 class="hp-hero__title">Master Methodologies, Drive Success</h2>
+                                <p class="hp-hero__description">Learn Agile and Scrum to elevate your team's potential and deliver results.</p>
+                                <a href="category.php?id=1" class="hp-hero__cta">Explore PM Courses</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- SLIDE 2: Data Management -->
+                <div class="hp-hero__slide" data-slide-index="1">
+                    <div class="hp-hero__slide-content">
+                        <div class="hp-hero__image-half"><div class="hp-hero__background" style="background-image: url('/Infodata/Adept_Training_Bootcamp002-medium.jpg');"></div></div>
+                        <div class="hp-hero__text-half">
+                            <div class="hp-hero__text-inner">
+                                <span class="hp-hero__eyebrow">Data & Analytics</span>
+                                <h2 class="hp-hero__title">Unlock Insights with Data</h2>
+                                <p class="hp-hero__description">From Python to AI, gain in-demand analytics skills for a modern, data-driven world.</p>
+                                <a href="category.php?id=4" class="hp-hero__cta">Explore Data Courses</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- SLIDE 3: Leadership -->
+                <div class="hp-hero__slide" data-slide-index="2">
+                    <div class="hp-hero__slide-content">
+                        <div class="hp-hero__image-half"><div class="hp-hero__background" style="background-image: url('/Infodata/Adept_Training_Bootcamp003-medium.jpg');"></div></div>
+                        <div class="hp-hero__text-half">
+                            <div class="hp-hero__text-inner">
+                                <span class="hp-hero__eyebrow">Leadership & Management</span>
+                                <h2 class="hp-hero__title">Lead with Confidence</h2>
+                                <p class="hp-hero__description">Develop your potential with courses on communication, strategic thinking, and team management.</p>
+                                <a href="category.php?id=9" class="hp-hero__cta">Explore Leadership Courses</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hp-hero__controls">
+                <button class="hp-hero__arrow hp-hero__arrow--prev" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+                <div class="hp-hero__dots"></div>
+                <button class="hp-hero__arrow hp-hero__arrow--next" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- ======================================= -->
+        <!-- 2. CORE SERVICES SECTION (New Classes) -->
+        <!-- ======================================= -->
+        <section class="hp-services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Core Service Offerings</h2>
+                    <p class="section-subtitle">Tailored solutions for individuals, teams, and entire organizations.</p>
+                </div>
+                <div class="hp-services__grid">
+                    <figure class="hp-services__card">
+                        <img src="/review/adept_group_training-small.webp" alt="A team in a corporate training session." loading="lazy">
+                        <figcaption class="hp-services__overlay">
+                            <h3>Corporate Training</h3>
+                            <button type="button" id="open-va-chat-btn" class="hp-services__button">Request a Consultation</button>
+                        </figcaption>
+                    </figure>
+                    <a href="/adept_programs.php" class="hp-services__card">
+                        <img src="/review/adept_online_training.jpg" alt="A person studying online with a laptop." loading="lazy">
+                        <figcaption class="hp-services__overlay">
+                            <h3>Individual Enrollment</h3>
+                            <span class="hp-services__button">View All Courses</span>
+                        </figcaption>
+                    </a>
+                    <a href="/about_us.php#contact" class="hp-services__card">
+                        <img src="/review/Improving_Teams_Training.jpg" alt="Blueprints and notes for curriculum development." loading="lazy">
+                        <figcaption class="hp-services__overlay">
+                            <h3>Group Bookings</h3>
+                            <span class="hp-services__button">Contact Us</span>
+                        </figcaption>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================= -->
+        <!-- 3. ACHIEVEMENTS SECTION (New Classes) -->
+        <!-- ======================================= -->
+        <section class="hp-achievements" style="background-image: url('/review/adept_milestones_successes.jpg');">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Milestone Success</h2>
+                </div>
+                <div class="hp-achievements__grid" id="achievements-counter">
+                    <div class="hp-achievements__card"><i class="fas fa-users"></i><div class="hp-achievements__number" data-target="15000">0</div><p class="hp-achievements__label">Professionals Trained</p></div>
+                    <div class="hp-achievements__card"><i class="fas fa-briefcase"></i><div class="hp-achievements__number" data-target="500">0</div><p class="hp-achievements__label">Corporate Partners</p></div>
+                    <div class="hp-achievements__card"><i class="fas fa-globe-africa"></i><div class="hp-achievements__number" data-target="45">0</div><p class="hp-achievements__label">Countries Represented</p></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Other sections like Testimonials and Clients would go here -->
+
+    </main>
+    
+    <!-- Floating UI, Modals, Footer -->
+    <a href="https://wa.me/254722527682" class="whatsapp-float" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+    <a href="#" class="scroll-to-top-button" id="scrollToTopBtn"><i class="fas fa-arrow-up"></i></a>
+    <div id="toast-container"></div>
+    <div class="va-chat-widget" id="va-chat-widget" aria-hidden="true"> <!-- Virtual Assistant HTML --> </div>
+    
+    <?php require __DIR__ . "/include/footer.php"; ?>
+
+    <!-- JavaScript Files -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <!-- ** THE ONLY JS FILE YOU NEED ** -->
+    <script src="/javascript/main2.js"></script>
+</body>
+</html>

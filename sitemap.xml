@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- =================================================== -->
+    <!--                CORE STATIC PAGES                  -->
+    <!-- =================================================== -->
+    <url>
+        <loc>https://www.adepteliteconsulting.com/</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/about_us.php</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/adept_programs.php</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/catalog.php</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/adept_centers.php</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/adept_blog.php</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- =================================================== -->
+    <!--            DYNAMICALLY GENERATED PAGES              -->
+    <!--        (These should be generated with PHP)         -->
+    <!-- =================================================== -->
+
+    <!-- Example: CATEGORY Pages -->
+    <!-- You would generate one <url> block for each category in your database -->
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=1</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=4</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=9</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=2</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=3</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=5</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=6</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=7</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=8</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=10</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=11</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=12</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=13</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=14</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=15</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=16</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=17</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=18</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=19</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=20</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=21</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=22</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=23</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=24</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+        <url>
+        <loc>https://www.adepteliteconsulting.com/category.php?id=25</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- ... add all your other category pages here ... -->
+
+
+    <!-- Example: COURSE DETAIL Pages -->
+    <!-- You would generate one <url> block for each course in your database -->
+    <url>
+        <loc>https://www.adepteliteconsulting.com/course_details.php?id=101</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/course_details.php?id=102</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <!-- ... add all your other course detail pages here ... -->
+
+
+    <!-- Example: BLOG ARTICLE Pages -->
+    <!-- You would generate one <url> block for each article in your database -->
+    <url>
+        <loc>https://www.adepteliteconsulting.com/adept_article.php?slug=5-strategies-employee-empowerment</loc>
+        <lastmod>2023-10-27</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.adepteliteconsulting.com/adept_article.php?slug=data-in-capacity-building</loc>
+        <lastmod>2023-10-26</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <!-- ... add all your other blog articles here ... -->
+
+</urlset>

@@ -1,0 +1,110 @@
+# ===================================================================
+# ADEPT TRAINING CENTER - .htaccess Configuration (Final Optimized Version)
+# Last Updated: 2025-10-05
+# ===================================================================
+
+# Turn on the rewrite engine, which is the heart of this file.
+RewriteEngine On
+
+# ===================================================================
+# 1. CANONICALIZATION (SEO Best Practice)
+# Enforce a single, consistent domain format for all traffic.
+# ===================================================================
+
+# --- Rule 1: Force HTTPS on all traffic ---
+# This ensures every connection is secure.
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# --- Rule 2: Force NON-WWW (Recommended) ---
+# This forces https://www.adepteliteconsulting.com to redirect to https://adepteliteconsulting.com
+RewriteCond %{HTTP_HOST} ^www\.adepteliteconsulting\.com [NC]
+RewriteRule ^(.*)$ https://adepteliteconsulting.com/$1 [L,R=301]
+
+# ===================================================================
+# 2. "PRETTY" URLS & ROUTING (SEO & User-Friendly)
+# This section handles clean URLs and dynamic script routing.
+# ===================================================================
+
+# --- Rule for the dynamic sitemap ---
+# Internally rewrites sitemap.xml to run the generator script.
+RewriteRule ^sitemap\.xml$ generate_sitemap.php [L]
+
+# --- CRITICAL FIX: Stop rewriting if the file or directory actually exists ---
+# This allows direct access to /fetch_courses.php and /process-group-inquiry.php,
+# preventing the AJAX 404/500 errors.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# --- Rule to remove the .php extension from URLs ---
+# This will only run if the request is not for an existing file (due to the rule above).
+# Allows users to go to /about_us instead of /about_us.php
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# --- Dynamic Page Rules ---
+# Rule for course category pages (e.g., /category/1)
+RewriteRule ^category/([0-9]+)(?:/.*)?$ category.php?id=$1 [L,NC]
+
+# Rule for single course detail pages (e.g., /course/101)
+RewriteRule ^course/([0-9]+)(?:/.*)?$ course_details.php?id=$1 [L,NC]
+
+# Rule for single blog articles (using slug, e.g., /blog/article/my-post)
+RewriteRule ^blog/article/([a-zA-Z0-9-]+)$ blog_article.php?slug=$1 [L,NC]
+
+# ===================================================================
+# 3. PERFORMANCE OPTIMIZATIONS
+# ===================================================================
+
+# --- Enable Gzip/Deflate Compression ---
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE application/javascript application/json application/rss+xml application/vnd.ms-fontobject application/x-font-ttf application/xhtml+xml application/xml font/opentype image/svg+xml image/x-icon text/css text/html text/plain text/xml
+</IfModule>
+
+# --- Leverage Browser Caching ---
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault                              "access plus 1 month"
+    ExpiresByType text/css                        "access plus 1 year"
+    ExpiresByType application/javascript          "access plus 1 year"
+    ExpiresByType image/jpeg                      "access plus 1 year"
+    ExpiresByType image/png                       "access plus 1 year"
+    ExpiresByType image/webp                      "access plus 1 year"
+    ExpiresByType image/gif                       "access plus 1 year"
+    ExpiresByType image/svg+xml                   "access plus 1 year"
+    ExpiresByType application/pdf                 "access plus 1 year"
+    ExpiresByType application/font-woff2          "access plus 1 year"
+</IfModule>
+
+# ===================================================================
+# 4. SECURITY HARDENING
+# ===================================================================
+
+# --- Prevent Directory Listing ---
+Options -Indexes
+
+# --- Protect .htaccess and other sensitive configuration files ---
+<Files ~ "^.*\.([Hh][Tt][AaPp]|env|config|log)$">
+    Order allow,deny
+    Deny from all
+    Satisfy All
+</Files>
+
+# --- Protect sensitive folders from direct access ---
+RewriteRule ^(include|vendor)/ - [F,L,NC]
+
+# ===================================================================
+# 5. CUSTOM ERROR PAGES & PHP HANDLER
+# ===================================================================
+
+ErrorDocument 403 /403.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php81” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php81 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
