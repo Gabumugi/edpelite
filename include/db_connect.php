@@ -1,12 +1,24 @@
 <?php
-// --- ADEPT TRAINING CENTER - LOCAL DATABASE CONNECTION ---
-// This project now includes the local SQL export, so the app connects to the
-// imported database used for course listings and related pages.
+// --- ADEPT TRAINING CENTER - DATABASE CONNECTION ---
+// Supports both local development and Render.com deployment
+// For Render.com, set DATABASE_URL environment variable
 
-$db_host = 'localhost';
-$db_name = 'adept_programs';
-$db_user = 'root';
-$db_pass = 'root';
+$db_host = getenv('DB_HOST') ?: 'localhost';
+$db_name = getenv('DB_NAME') ?: 'adept_programs';
+$db_user = getenv('DB_USER') ?: 'root';
+$db_pass = getenv('DB_PASS') ?: 'root';
+
+// Support for DATABASE_URL (Render.com standard format)
+$database_url = getenv('DATABASE_URL');
+if ($database_url) {
+    $url = parse_url($database_url);
+    if ($url) {
+        $db_host = $url['host'] ?? 'localhost';
+        $db_user = $url['user'] ?? 'root';
+        $db_pass = $url['pass'] ?? '';
+        $db_name = ltrim($url['path'] ?? '', '/') ?: 'adept_programs';
+    }
+}
 
 $pdo = null;
 

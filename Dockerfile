@@ -1,25 +1,17 @@
-FROM php:8.3-apache
+FROM php:8.3-cli
 
 # Install required PHP extensions
 RUN docker-php-ext-install pdo pdo_mysql
 
-# Enable Apache mod_rewrite for URL rewriting if needed
-RUN a2enmod rewrite
-
 # Copy application files
-COPY . /var/www/html/
+COPY . /app/
 
 # Set working directory
-WORKDIR /var/www/html
+WORKDIR /app
 
-# Configure Apache to serve from the root
-RUN sed -i 's|/var/www/html|/var/www/html|g' /etc/apache2/sites-available/000-default.conf
-
-# Expose port 8000 (Render will forward traffic through this)
+# Expose port (Render.com will pass PORT via environment variable)
 EXPOSE 8000
 
-# Set proper permissions
-RUN chown -R www-data:www-data /var/www/html
-
-# Start Apache
-CMD ["apache2-foreground"]
+# Start PHP built-in server listening on 0.0.0.0 to accept external connections
+# Render.com will pass the PORT environment variable at runtime
+CMD exec php -S 0.0.0.0:${PORT:-8000}
