@@ -1,0 +1,140 @@
+.centers-page__container{max-width:1400px;margin:0 auto;padding:2rem 15px}.centers-page__layout{display:grid;grid-template-columns:1fr 400px;gap:2.5rem}.centers-page__grid{display:grid;grid-template-columns:1fr;gap:1.5rem}.centers-page__sidebar .map-widget{position:sticky;top:20px;background-color:#fff;border-radius:8px;padding:1.5rem;box-shadow:0 4px 20px rgba(0,0,0,.05)}.map-widget__title{font-size:1.4rem;margin-bottom:1rem;border-bottom:2px solid #0056b3;padding-bottom:.5rem}.centers-page__map{width:100%;height:500px;border-radius:8px}
+.center-card-link { text-decoration: none; color: inherit; display: block; }
+.center-card{display:flex;align-items:center;background:linear-gradient(to right,#fff 0,#eaf5ff 100%);border-radius:12px;box-shadow:0 5px 25px rgba(0,0,0,.07);overflow:hidden;cursor:pointer;transition:transform .3s,box-shadow .3s,border-color .3s;border:2px solid transparent}.center-card:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 10px 30px rgba(0,86,179,.12)}.center-card.active{border-color:#0056b3;box-shadow:0 0 0 4px rgba(0,86,179,.2),0 10px 30px rgba(0,86,179,.12);transform:translateY(-5px) scale(1.02)}.center-card__image{width:70%;align-self:stretch;min-height:220px;background-size:cover;background-position:center;flex-shrink:0;transition:transform .4s}.center-card:hover .center-card__image{transform:scale(1.05)}.center-card__content{width:30%;padding:1.5rem;flex-grow:1;display:flex;flex-direction:column;justify-content:center}.center-card__title{font-size:1.4rem;margin-bottom:.5rem;color:#0056b3}.center-card__address{color:#6c757d;margin-bottom:1rem;font-size:.95rem}.center-card__address i{margin-right:5px}.center-card__tagline{font-style:italic;color:#333;margin-bottom:1rem;border-left:3px solid #007bff;padding-left:1rem}.center-card__contact{display:flex;flex-direction:column;gap:.75rem;border-top:1px solid #e9ecef;padding-top:1rem;margin-top:1rem}.center-card__contact a{text-decoration:none;color:#333;font-weight:600;transition:color .2s}.center-card__contact a:hover{color:#0056b3}.center-card__contact a i{margin-right:8px;width:20px}.centers-page__pagination{margin-top:3rem;display:flex;justify-content:center}.pagination-list{list-style:none;padding:0;display:flex;gap:0;box-shadow:0 5px 15px rgba(0,86,179,.1);border-radius:8px;overflow:hidden}.page-item .page-link{display:block;padding:12px 18px;text-decoration:none;color:#0056b3;background-color:#fff;border-left:1px solid #dee2e6;transition:background-color .2s,color .2s;font-weight:500}.page-item:first-child .page-link{border-left:none}.page-item:not(.disabled) .page-link:hover{background-color:#f1f6fd}.page-item.active .page-link{background-color:#0056b3;color:#fff;border-color:#0056b3;cursor:default;pointer-events:none}.page-item.disabled .page-link{color:#6c757d;background-color:#f8f9fa;cursor:not-allowed}@media (max-width:992px){.centers-page__layout{grid-template-columns:1fr}.centers-page__sidebar{order:-1;margin-bottom:2rem}.centers-page__map{height:400px}}@media (max-width:768px){.center-card{flex-direction:column}.center-card__content,.center-card__image{width:100%}.center-card__image{height:200px}}
+
+/* --- "Join Us" Newsletter Section --- */
+.join-us-section {
+   background: #0056B3;
+   background-image: linear-gradient(183deg, rgba(0, 86, 179, 1) 5%, rgba(248, 249, 250, 1) 35%, rgba(255, 255, 255, 1) 44%);
+    padding: 4rem 15px;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.join-us-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.join-us-section h2 {
+    font-size: 2rem;
+    color: #0d3b4e;
+    margin-bottom: 1rem;
+}
+
+.join-us-section p {
+    color: #6c757d;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.newsletter-form input[type="email"] {
+    width: 100%;
+    max-width: 350px;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.newsletter-form input[type="email"]:focus {
+    outline: none;
+    border-color: #0056b3; /* Adept Blue focus */
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.2);
+}
+
+.newsletter-form button {
+    padding: 0.9rem 2rem;
+    background-color: #0056b3; /* Adept Blue */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.newsletter-form button:hover {
+    background-color: #004494; /* Darker Adept Blue */
+}
+
+/* --- "Advance Your Career" Main CTA Section --- */
+.cta-section {
+    position: relative; /* Essential for the blurred overlay */
+    padding: 5rem 15px;
+    text-align: center;
+    color: #0056b3; /*ffffff;*/
+    overflow: hidden; /* Contains the blurred edges */
+}
+
+.cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #0056B3;
+    background-image: linear-gradient(183deg, rgba(0, 86, 179, 1) 5%, rgba(248, 249, 250, 1) 35%, rgba(255, 255, 255, 1) 44%);
+  
+    /*background-image: var(--bg-image);  Uses the image from the HTML style */
+   /* background-size: cover;
+    background-position: center;
+    filter: blur(8px) brightness(0.5); Blur and darken the background */
+    transform: scale(1.05); /* Prevent blurred edges from showing */
+    z-index: 1;
+}
+
+.cta-container {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+    margin-bottom: 1rem;
+}
+
+.cta-section p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 2.5rem auto;
+    opacity: 0.9;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #0d3b4e;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 1rem 2.5rem;
+    border-radius: 50px; /* Pill shape */
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.cta-button i {
+    margin-left: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover i {
+    transform: translateX(5px);
+}

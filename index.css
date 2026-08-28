@@ -1,0 +1,267 @@
+:root{--primary-color:#0056b3;--primary-hover-color:#00418a;--secondary-color:#007bff;--text-color-dark:#333;--dark-color:#212529;--light-color:#ffffff;--border-color-light:#dee2e6;--top-bar-bg:#f1f3f5}*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:var(--text-color-dark);background-color:var(--light-color)}.container{max-width:1200px;margin:0 auto;padding:0 15px}main{padding-top:0}a{text-decoration:none;color:var(--primary-color);transition:color .3s ease}a:hover{color:var(--primary-hover-color)}h2{font-size:2.2rem;text-align:center;margin-bottom:2.5rem}.site-header{position:fixed;width:100%;z-index:999;background-color:var(--light-color);box-shadow:0 2px 4px rgba(0,0,0,.05)}.top-bar{background-color:var(--top-bar-bg);padding:8px 0;font-size:.9rem;border-bottom:1px solid var(--border-color-light)}.top-bar-content{display:flex;justify-content:space-between;align-items:center}.contact-info a,.social-links-top a{color:#555;margin-right:20px;transition:color .2s ease-in-out}.contact-info a:hover,.social-links-top a:hover{color:var(--primary-color)}.contact-info i,.social-links-top i{margin-right:6px;color:var(--primary-color)}.main-nav-area{padding:10px 0;position:relative}.main-nav-content{display:flex;justify-content:space-between;align-items:center}.logo-container img{max-height:250px;width:auto;display:block}.main-navigation-desktop ul{list-style:none;margin:0;padding:0;display:flex}.main-navigation-desktop li{margin-left:30px}.main-navigation-desktop .nav-link{font-weight:900;color:var(--text-color-dark);padding:10px 0;position:relative;font-size:2.05rem}.main-navigation-desktop .nav-link::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background-color:var(--primary-color);transition:width .3s ease-in-out}.main-navigation-desktop .nav-link.active::after,.main-navigation-desktop .nav-link:hover::after{width:100%}.main-navigation-desktop .nav-link.active{color:var(--primary-color)}.hamburger-menu{display:none;background:0 0;border:none;cursor:pointer;padding:10px}.hamburger-menu .line{display:block;width:25px;height:3px;background-color:var(--text-color-dark);margin:5px 0;transition:all .3s}.main-navigation-mobile{position:absolute;top:100%;left:0;width:100%;background-color:var(--light-color);box-shadow:0 5px 15px rgba(0,0,0,.1);max-height:0;overflow:hidden;transition:max-height .4s ease-out}.main-navigation-mobile.open{max-height:500px}.main-navigation-mobile ul{list-style:none;padding:1rem 0}.main-navigation-mobile li a{display:block;padding:1rem 1.5rem;color:var(--dark-color);font-weight:500}.adept-slider-wrapper{position:relative;width:100%;height:700px;overflow:hidden;background-color:#0d3b4e}.adept-hero-slider{width:100%;height:100%}.adept-hero-slide-wrapper{display:flex;width:100%;height:100%;transition:transform .8s cubic-bezier(.77,0,.175,1)}.adept-hero-slide{flex:0 0 100%;width:100%;height:100%;position:relative;display:flex;justify-content:center;align-items:center;text-align:center}.adept-hero-background{position:absolute;top:5px;left:0;width:100%;height:100%;background-size:cover;background-position:center;z-index:1;animation:kenburns 10s infinite}@keyframes kenburns{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}.adept-hero-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background-color:rgba(13,59,78,.00006);z-index:2}.adept-hero-content-container{position:relative;z-index:3;color:#fff;max-width:900px;padding:2rem}.adept-slide-title{font-size:3.5rem;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.5);margin-bottom:1rem}.adept-slide-description{font-size:1.25rem;max-width:600px;margin:0 auto 2.5rem auto;opacity:.9}.hero-search-form-wrapper{margin-bottom:2.5rem}.hero-search-form{display:flex;max-width:500px;margin:0 auto;background-color:#fff;border-radius:50px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.2)}.hero-search-form input{flex-grow:1;border:none;background:0 0;padding:0 20px;font-size:1rem;outline:0;color:#333}.hero-search-form button{background-color:#0056b3;color:#fff;border:none;border-radius:50px;padding:12px 25px;font-weight:600;cursor:pointer;transition:background-color .3s}.hero-search-form button:hover{background-color:#00418a}.upcoming-courses-wrapper{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}.upcoming-course-card{display:flex;align-items:center;background-color:rgba(255,255,255,.85);backdrop-filter:blur(8px);border:1px solid rgba(0,86,179,.35);padding:15px 20px;border-radius:12px;color:#003152;text-decoration:none;text-align:left;min-width:250px;transition:background-color .3s,transform .3s}.upcoming-course-card:hover{background-color:rgba(255,255,255,.95);transform:translateY(-5px)}.upcoming-course-card i{font-size:1.8rem;margin-right:15px;opacity:.8}.course-card-info strong{font-size:1rem;display:block}.course-card-info span{font-size:.8rem;opacity:.7}.adept-slider-controls{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:4;display:flex;align-items:center;gap:15px}.adept-slider-arrow{background-color:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;transition:background-color .3s}.adept-slider-arrow:hover{background-color:rgba(255,255,255,.4)}.adept-slider-dots{display:flex;gap:10px}.adept-slider-dot{width:16px;height:16px;cursor:pointer;background:0 0;border:none;padding:0;position:relative}.adept-slider-dot .progress{width:100%;height:100%;transform:rotate(-90deg)}.adept-slider-dot .bg{fill:none;stroke:rgba(255,255,255,.3);stroke-width:2}.adept-slider-dot .progress-circle{fill:none;stroke:#fff;stroke-width:2;stroke-dasharray:56.54;stroke-dashoffset:56.54}.adept-slider-dot.active .progress-circle{animation:progress 10s linear forwards}@keyframes progress{from{stroke-dashoffset:56.54}to{stroke-dashoffset:0}}.section-header{text-align:center;margin-bottom:3rem;max-width:750px;margin-left:auto;margin-right:auto}.section-title{font-size:2.5rem;font-weight:700;color:#212529;margin-bottom:1rem}.section-subtitle{font-size:1.1rem;color:#6c757d;line-height:1.7}.parallax-cta-section{position:relative;padding:6rem 1rem;background-attachment:fixed;background-position:center;background-repeat:no-repeat;background-size:cover;text-align:center}.parallax-cta-section::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(circle farthest-corner at 10% 20%,rgba(202,248,255,.1) 0,rgba(186,204,227,.5) 51.2%,rgba(117,144,179,.7) 100.1%)}.parallax-cta-section .container{position:relative;z-index:2}.floating-cta-box{max-width:850px;min-height:350px;margin:0 auto;padding:2rem;border-radius:8px;border:3.5px solid rgba(255,255,255,.2);box-shadow:0 10px 30px rgba(0,0,0,.2)}.cta-title{font-size:2rem;font-weight:700;color:#003152;margin-bottom:1rem}.animated-sentences{min-height:90px;margin-bottom:1.5rem;position:relative}.cta-sentence{font-size:1.5rem;line-height:1.7;font-weight:700;opacity:0;transition:opacity .8s ease,transform .8s ease;position:absolute;width:100%;left:0;padding:0 1rem}.cta-sentence[data-animation=pop-from-left]{transform:translateX(-50px)}.cta-sentence[data-animation=pop-from-right]{transform:translateX(50px)}.cta-sentence[data-animation=pop-from-bottom]{transform:translateY(50px)}.cta-sentence.is-visible{opacity:1;transform:translate(0,0)}.cta-button{display:inline-block;background-color:#0056b3;color:#fff;padding:1rem 2.5rem;border:none;border-radius:8px;font-size:1rem;font-weight:700;text-decoration:none;transition:all .3s ease}.cta-button:hover{background-color:#007bff;color:#003152;transform:translateY(-4px);box-shadow:0 8px 25px rgba(0,0,0,.2)}.adept-offers-section{padding:5rem 1rem;background-color:#f8f9fa;text-align:center}.adept-offers-container{max-width:1200px;margin:0 auto}.adept-features-title{font-size:2.5rem;font-weight:700;color:#0d3b4e;margin-bottom:1rem}.adept-offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}.adept-offer-card{position:relative;display:block;text-decoration:none;overflow:hidden;box-shadow:0 5px 25px rgba(0,0,0,.1);transition:transform .4s ease,box-shadow .4s ease;aspect-ratio:4/3;min-height:300px;border-radius:8px}.adept-offer-card:hover{transform:translateY(-10px);box-shadow:0 15px 40px rgba(0,49,82,.2)}.adept-offer-card-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.adept-offer-card:hover .adept-offer-card-img{transform:scale(1.05)}.adept-offer-card-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(to top,rgba(0,49,82,.95) 0,transparent 70%);display:flex;flex-direction:column;justify-content:flex-end;padding:2rem}.adept-offer-card-text{color:#fff;text-align:left}.adept-offer-card-text h3{font-size:1.8rem;font-weight:600;margin-bottom:.5rem}.adept-offer-card-button{display:inline-block;background-color:#fff;color:#0056b3;padding:.75rem 1.5rem;border-radius:50px;font-weight:600;font-size:1rem;margin-top:1rem;transition:all .3s ease}.adept-offer-card-button:hover{background-color:#007bff;color:#fff;transform:scale(1.05)}.achievements-section{padding:5rem 1rem;position:relative;background-size:cover;background-position:center;background-attachment:fixed;color:#fff}.achievements-section::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background-color:rgba(0,86,179,.85);z-index:1}.achievements-section .container{position:relative;z-index:2}.achievements-section .section-header .section-subtitle,.achievements-section .section-header .section-title{color:#fff}.achievements-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}.achievement-card{background-color:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:2rem;text-align:center;backdrop-filter:blur(5px);transition:background-color .3s,transform .3s}.achievement-card:hover{background-color:rgba(255,255,255,.2);transform:translateY(-5px)}.achievement-icon i{font-size:2.5rem;margin-bottom:1rem}.achievement-number{font-size:3rem;font-weight:700;line-height:1.1}.achievement-label{font-size:1rem;font-weight:500;margin-top:.5rem;opacity:.8}.testimonials-section{padding:5rem 1rem;background-color:#f8f9fa}.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem}.testimonial-card{background-color:#fff;border-radius:10px;box-shadow:0 5px 25px rgba(0,0,0,.07);overflow:hidden;transition:transform .3s,box-shadow .3s}.testimonial-card:hover{transform:translateY(-8px);box-shadow:0 10px 30px rgba(0,0,0,.1)}.testimonial-content{padding:2.5rem 2rem 2rem;position:relative;text-align:center}.testimonial-avatar{width:90px;height:90px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.1);margin:-65px auto 1rem auto;display:block;position:relative}.quote-icon{position:absolute;top:20px;left:20px;font-size:2.5rem;color:#0056b3;opacity:.1}.testimonial-stars{color:#ffc107;margin-bottom:1rem}.testimonial-quote p{font-style:italic;color:#555;margin:0}.testimonial-author{margin-top:1.5rem}.author-name{display:block;font-weight:700}.author-title{display:block;font-size:.9rem;color:#6c757d}.adept-clients-section{padding:4rem 0;background-color:#f8f9fa}.adept-logo-scroller-viewport{max-width:1200px;margin:0 auto;overflow:hidden}.adept-logo-scroller-track{display:flex;flex-wrap:nowrap;gap:80px;animation:adept-scroll 40s linear infinite}.adept-client-logo{flex:0 0 auto;display:flex;align-items:center;justify-content:center}.adept-client-logo img{max-height:55px;width:auto;transition:all .3s ease}.adept-client-logo:hover img{transform:scale(1.1)}@keyframes adept-scroll{to{transform:translate(calc(-50% - 40px))}}.animate-on-scroll{opacity:0;transform:translateY(30px);transition:opacity .6s ease-out,transform .6s ease-out}.animate-on-scroll.visible{opacity:1;transform:translateY(0)}@media (max-width:1199px){.adept-offers-grid{grid-template-columns:repeat(2,1fr)}}@media (max-width:767px){.adept-slider-wrapper{height:650px;min-height:0}.adept-slide-title{font-size:2.5rem}.adept-slide-description{font-size:1.1rem}.upcoming-courses-wrapper{flex-direction:column;align-items:center}.adept-features-title,.section-title{font-size:2rem}.achievements-section,.adept-offers-section,.testimonials-section{padding:3rem 1rem}.adept-offers-grid{grid-template-columns:1fr;max-width:500px;margin-left:auto;margin-right:auto}.adept-offer-card{aspect-ratio:4/3}.adept-offer-card-text{text-align:center}}@media (max-width:576px){.adept-slider-wrapper{height:600px}.adept-offer-card-overlay{padding:1.5rem}.adept-offer-card-text h3{font-size:1.2rem}.adept-offer-card-button{font-size:.9rem;padding:.6rem .5rem}}
+
+/* =================================== */
+/*   NEW: PROGRAM SHOWCASE SECTION     */
+/*   (Based on the achievements layout)  */
+/* =================================== */
+
+.program-showcase-section {
+    position: relative;
+    padding: 5rem 1rem;
+    background-color: #2a79cc; /* Solid blue background from the image */
+    color: #ffffff; /* Default text color for the section */
+}
+
+/* Ensure section titles are white against the blue background */
+.program-showcase-section .section-header .section-title,
+.program-showcase-section .section-header .section-subtitle {
+    color: #ffffff;
+}
+
+.program-grid {
+    display: grid;
+    /* Responsive grid: 4 columns on large screens, wraps automatically */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.program-card {
+    /* "Glassmorphism" card effect */
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    color: #ffffff; /* Ensures text inside link is white */
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+    
+    /* Flexbox to vertically align content */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.program-card:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Brighter on hover */
+    transform: translateY(-8px); /* "Lift" effect on hover */
+}
+
+.program-icon i {
+    font-size: 2.8rem;
+    margin-bottom: 1.25rem;
+    opacity: 0.95;
+}
+
+.program-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 0.75rem 0;
+}
+
+.program-description {
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.6;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* =================================== */
+/*   1 ROW, 4 COLUMN FEATURE GRID      */
+/* =================================== */
+
+.four-column-section {
+    padding: 4rem 1rem;
+    background-color: #f8f9fa; /* A light, clean background */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* The magic for the grid layout */
+.four-column-grid {
+    display: grid;
+    /* This creates four equal-width columns on large screens */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem; /* The space between each card */
+}
+
+/* Styling for each individual card in the grid */
+.feature-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .1);
+}
+
+.feature-icon {
+    margin-bottom: 1rem;
+}
+
+.feature-icon img {
+    height: 50px; /* Control the size of your icons */
+    width: auto;
+}
+
+.feature-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #0056b3; /* Your primary blue */
+    margin-bottom: 0.75rem;
+}
+
+.feature-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+}
+
+.feature-link {
+    display: inline-block;
+    font-weight: 600;
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.feature-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+
+/* ========================================= */
+/*   RESPONSIVE STYLES FOR TABLETS & MOBILE  */
+/* ========================================= */
+
+/* For tablets and smaller laptops */
+@media (max-width: 992px) {
+    .four-column-grid {
+        /* Switch to a 2-column grid */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* For mobile phones */
+@media (max-width: 576px) {
+    .four-column-grid {
+        /* Stack all cards into a single column */
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================== */
+/*   INFINITE CARD SCROLLER SECTION    */
+/* =================================== */
+
+.card-scroller-section {
+    padding: 4rem 0; /* Add padding top/bottom, but not left/right */
+    background-color: #f8f9fa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* The viewport creates a "window" for the track to scroll within */
+.scroller-viewport {
+    overflow: hidden; /* This is the most important property! */
+    position: relative;
+    /* This creates a fade-out effect on the edges for a cleaner look */
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+/* The track holds all the cards and is what we animate */
+.scroller-track {
+    display: flex; /* Lines up all the cards in a single row */
+    gap: 1.5rem; /* Space between cards */
+    
+    /* 
+    Calculate the total width of the track.
+    (Card Width + Gap Width) * Total Number of Cards 
+    (300px + 24px) * 12 cards = 3888px 
+    */
+    width: calc((300px + 1.5rem) * 12);
+    
+    /* The animation itself */
+    animation: scrollAnimation 60s linear infinite;
+}
+
+/* Pause the animation when the user hovers over it */
+.scroller-viewport:hover .scroller-track {
+    animation-play-state: paused;
+}
+
+/* The keyframe animation that moves the track */
+@keyframes scrollAnimation {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        /* 
+        Move the track to the left by the width of the FIRST set of cards.
+        (300px + 24px) * 6 cards = -1944px
+        */
+        transform: translateX(calc((300px + 1.5rem) * -6));
+    }
+}
+
+/* =================================== */
+/*   INFINITE CARD SCROLLER SECTION    */
+/*   (With Floating Blue Shadow Effect)  */
+/* =================================== */
+
+/* ... (the rest of the scroller CSS like .card-scroller-section, .scroller-viewport, etc., remains the same) ... */
+
+
+/* --- Card Styling --- */
+/* We reuse the feature-card styles but give them a fixed width */
+.feature-card {
+    width: 300px; 
+    flex-shrink: 0; 
+    
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px; /* Slightly more rounded for a softer feel */
+    padding: 2rem;
+    text-align: center;
+
+    /* === CHANGED LINE === */
+    /* A soft, diffused blue shadow to create the initial floating effect */
+    box-shadow: 0 10px 30px -5px rgba(0, 86, 179, 0.2); 
+    
+    /* The transition now includes box-shadow for a smooth change */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    /* The card lifts up slightly, as before */
+    transform: translateY(-10px); 
+
+    /* === CHANGED LINE === */
+    /* On hover, the shadow becomes stronger and more spread out, enhancing the "lifted" look */
+    box-shadow: 0 20px 40px -10px rgba(0, 86, 179, 0.3);
+}
+
+
+/* (The rest of your .feature-card styles for title, description, etc. remain the same) */
+.feature-icon img { height: 50px; width: auto; }
+.feature-title { font-size: 1.25rem; font-weight: 600; color: #0056b3; margin-bottom: 0.75rem; }
+.feature-description { font-size: 0.95rem; line-height: 1.6; color: #6c757d; margin-bottom: 1.5rem; }
+.feature-link { font-weight: 600; color: #007bff; text-decoration: none; }
+.feature-link:hover { text-decoration: underline; }
