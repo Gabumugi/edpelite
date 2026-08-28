@@ -1,0 +1,9 @@
+.git
+.gitignore
+.DS_Store
+.env.example
+error_log
+node_modules
+README.md
+*.jsonl
+.vscode

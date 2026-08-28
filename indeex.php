@@ -68,7 +68,7 @@ if (!function_exists('is_active')) {
     <header class="main-header">
         <nav class="container">
             <a href="/" class="logo">
-                <img src="/Infodata/Adept_Elite_Logode.png" alt="Adept Training Center Logo" style="height: 50px; width: auto;">
+                <img src="/img/team/Adept_Elite_Logo.png" alt="Adept Training Center Logo" style="height: 50px; width: auto;">
             </a>
             <ul class="nav-links">
                 <li><a href="/" class="<?= is_active('index.php', $currentPage); ?>">Home</a></li>

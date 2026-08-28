@@ -28,7 +28,7 @@ if (file_exists($env_file)) {
 
 // --- 2. Core Application Constants ---
 define('ENVIRONMENT', getenv('ENVIRONMENT') ?: 'production'); // Default to 'production' for safety
-define('APP_URL', rtrim(getenv('APP_URL'), '/'));
+define('APP_URL', rtrim((string) (getenv('APP_URL') ?: ''), '/'));
 
 // --- 3. Error Reporting ---
 // Professional setup: Show errors in development, log them in production.
@@ -55,17 +55,17 @@ define('JS_PATH', BASE_PATH . '/javascript');
 define('IMAGES_PATH', BASE_PATH . '/images');
 
 // --- 6. Database Connection Constants (Loaded securely from .env) ---
-define('DB_HOST', getenv('DB_HOST'));
-define('DB_NAME', getenv('DB_NAME'));
-define('DB_USER', getenv('DB_USER'));
-define('DB_PASS', getenv('DB_PASS'));
-define('DB_CHARSET', getenv('DB_CHARSET'));
+define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+define('DB_NAME', getenv('DB_NAME') ?: '');
+define('DB_USER', getenv('DB_USER') ?: '');
+define('DB_PASS', getenv('DB_PASS') ?: '');
+define('DB_CHARSET', getenv('DB_CHARSET') ?: 'utf8mb4');
 define('DB_DSN', "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET);
 
 // --- 7. Site Information Constants ---
-define('SITE_NAME', getenv('SITE_NAME'));
-define('SITE_EMAIL', getenv('SITE_EMAIL'));
-define('ADMIN_EMAIL', getenv('ADMIN_EMAIL'));
+define('SITE_NAME', getenv('SITE_NAME') ?: 'Adept Training Center');
+define('SITE_EMAIL', getenv('SITE_EMAIL') ?: '');
+define('ADMIN_EMAIL', getenv('ADMIN_EMAIL') ?: '');
 
 // --- 8. Secure Session Configuration ---
 // Call this function before any output if a page needs sessions.

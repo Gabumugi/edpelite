@@ -1,0 +1,26 @@
+{
+  "name": "adept-elite-consulting",
+  "version": "1.0.0",
+  "description": "Adept Elite Consulting - Training Programs Platform",
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "start": "php -S 0.0.0.0:${PORT:-8000}",
+    "dev": "php -S 127.0.0.1:8000",
+    "build": "echo 'PHP application - no build needed'",
+    "test": "php -l *.php include/*.php"
+  },
+  "keywords": [
+    "training",
+    "consulting",
+    "courses",
+    "professional-development"
+  ],
+  "author": "Adept Elite Consulting",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gabumugi/edpelite.git"
+  }
+}

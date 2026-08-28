@@ -21,12 +21,25 @@ if ($course_id <= 0) {
 
 // --- Data Fetching ---
 try {
-    $sql = "SELECT c.*, cat.category_name, d.duration_days, f.fee_amount_usd 
-            FROM course AS c
-            LEFT JOIN duration AS d ON d.duration_id = c.duration_id
-            LEFT JOIN fees AS f ON f.fee_id = c.fee_id
-            LEFT JOIN categories AS cat ON cat.category_id = c.category_id
-            WHERE c.course_id = :id";
+    // Check if categories table exists
+    $has_categories = $pdo->query("SELECT 1 FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name = 'categories' LIMIT 1")->fetchColumn();
+    
+    // Build query based on table availability
+    if ($has_categories) {
+        $sql = "SELECT c.*, cat.category_name, d.duration_days, f.fee_amount_usd 
+                FROM course AS c
+                LEFT JOIN duration AS d ON d.duration_id = c.duration_id
+                LEFT JOIN fees AS f ON f.fee_id = c.fee_id
+                LEFT JOIN categories AS cat ON cat.category_id = c.category_id
+                WHERE c.course_id = :id";
+    } else {
+        $sql = "SELECT c.*, NULL AS category_name, d.duration_days, f.fee_amount_usd 
+                FROM course AS c
+                LEFT JOIN duration AS d ON d.duration_id = c.duration_id
+                LEFT JOIN fees AS f ON f.fee_id = c.fee_id
+                WHERE c.course_id = :id";
+    }
+    
     $stmt = $pdo->prepare($sql);
     $stmt->execute(['id' => $course_id]);
     $course = $stmt->fetch(PDO::FETCH_ASSOC);

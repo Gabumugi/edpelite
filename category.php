@@ -13,9 +13,19 @@ if ($category_id <= 0) {
 
 // --- Fetch Category Details for SEO & Display ---
 try {
-    $stmt = $pdo->prepare("SELECT category_name, category_description, category_tagline FROM categories WHERE category_id = :id");
-    $stmt->execute(['id' => $category_id]);
-    $category = $stmt->fetch(PDO::FETCH_ASSOC);
+    // Check if categories table exists
+    $has_categories = $pdo->query("SELECT 1 FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name = 'categories' LIMIT 1")->fetchColumn();
+    
+    if ($has_categories) {
+        $stmt = $pdo->prepare("SELECT category_name, category_description, category_tagline FROM categories WHERE category_id = :id");
+        $stmt->execute(['id' => $category_id]);
+        $category = $stmt->fetch(PDO::FETCH_ASSOC);
+    } else {
+        // Fallback: treat course as a pseudo-category
+        $stmt = $pdo->prepare("SELECT course_name as category_name, course_description as category_description, '' as category_tagline FROM course WHERE course_id = :id");
+        $stmt->execute(['id' => $category_id]);
+        $category = $stmt->fetch(PDO::FETCH_ASSOC);
+    }
 } catch (PDOException $e) {
     http_response_code(500);
     error_log("DB Error fetching category details: " . $e->getMessage());

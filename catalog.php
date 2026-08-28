@@ -2,6 +2,11 @@
 // 1. CONNECT TO DATABASE
 require "include/header1.php"; 
 
+// Ensure database connection is available
+if (!isset($pdo) || !($pdo instanceof PDO)) {
+    require "include/db_connect.php";
+}
+
 // 2. INITIALIZE VARIABLES
 $pageHeader = "Showing: All Courses";
 $courses = [];
@@ -57,13 +62,13 @@ elseif (isset($_GET['c']) && trim($_GET['c']) !== '') {
 
 // 4. EXECUTE THE QUERY
 try {
-    if (isset($pdo)) {
+    if (isset($pdo) && ($pdo instanceof PDO)) {
         $stmt = $pdo->prepare($sql);
         $stmt->execute($params);
         $courses = $stmt->fetchAll(PDO::FETCH_ASSOC);
     } else {
         // Fallback error if connection missing
-        echo "<p style='color:red; text-align:center;'>DB Connection missing in header1.php</p>";
+        echo "<p style='color:red; text-align:center;'>DB Connection Error: Database could not be initialized.</p>";
     }
 } catch (PDOException $e) {
     echo "<p style='color:red; text-align:center;'>Database Error: " . $e->getMessage() . "</p>";

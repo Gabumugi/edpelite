@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: adept-elite-consulting
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: DATABASE_URL
+        sync: false
+    autoDeploy: true
+    healthCheckPath: /

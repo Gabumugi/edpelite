@@ -1,0 +1,108 @@
+/* ======================================================== */
+/*      /css/programs-page.css
+/* ======================================================== */
+
+.page-hero {
+    background: linear-gradient(135deg, #0d3b4e, #0056b3);
+    color: #fff;
+    padding: 4rem 1.5rem;
+    text-align: center;
+}
+
+.page-hero__title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.page-hero__subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.page-content-area {
+    padding: 3rem 1.5rem;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.category-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0, 86, 179, 0.15);
+}
+
+.card-image {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #eee;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Pushes footer link to the bottom */
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    color: #2c3e50;
+}
+
+.card-description {
+    font-size: 0.95rem;
+    color: #6c757d;
+    line-height: 1.6;
+    flex-grow: 1; /* Fills available space */
+}
+
+.card-footer-link {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #0056b3;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.card-footer-link i {
+    margin-left: 5px;
+    transition: transform 0.3s;
+}
+
+.category-card:hover .card-footer-link i {
+    transform: translateX(5px);
+}
+
+.no-results {
+    text-align: center;
+    padding: 3rem;
+    color: #6c757d;
+}

@@ -19,7 +19,7 @@ $page_meta_description = "Advance your career with Adept Training Center. We off
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <!-- ** THE ONLY CSS FILE YOU NEED ** -->
-    <link rel="stylesheet" href="css/main2.css"> 
+    <link rel="stylesheet" href="main.css">
 
     <!-- Font Awesome -->
     <script src="https://kit.fontawesome.com/27ae433552.js" crossorigin="anonymous" async></script>
@@ -29,7 +29,7 @@ $page_meta_description = "Advance your career with Adept Training Center. We off
     <div id="preloader"><div class="spinner"></div></div>
 
     <!-- Header (included from a separate file) -->
-    <?php require __DIR__ . "/include/header1.php"; ?>
+    <?php if (is_file(__DIR__ . '/include/header1.php')) { require __DIR__ . '/include/header1.php'; } ?>
 
     <main class="homepage">
         <!-- ======================================= -->
@@ -148,11 +148,11 @@ $page_meta_description = "Advance your career with Adept Training Center. We off
     <div id="toast-container"></div>
     <div class="va-chat-widget" id="va-chat-widget" aria-hidden="true"> <!-- Virtual Assistant HTML --> </div>
     
-    <?php require __DIR__ . "/include/footer.php"; ?>
+    <?php if (is_file(__DIR__ . '/include/footer.php')) { require __DIR__ . '/include/footer.php'; } ?>
 
     <!-- JavaScript Files -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     <!-- ** THE ONLY JS FILE YOU NEED ** -->
-    <script src="/javascript/main2.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>

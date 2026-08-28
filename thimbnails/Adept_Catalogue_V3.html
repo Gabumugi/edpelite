@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adept Training Center - Course Catalogue</title>
+    <style>
+        /* --- Theme Variables from Flyer --- */
+        :root {
+            --theme-primary-blue: #0098d9;
+            --theme-primary-hover: #007bb0;
+            --theme-dark-blue: #1c2c3a;
+            --theme-bg-light: #e8f1f5;
+            --theme-text-light: #ffffff;
+            --theme-text-dark: #333333;
+            --theme-content-bg: #ffffff;
+            --theme-border: #dee2e6;
+        }
+
+        /* --- General Body and Typography --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--theme-bg-light);
+            color: var(--theme-text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 20px auto;
+            background-color: var(--theme-content-bg);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* --- Page Header --- */
+        .page-header {
+            position: relative;
+            background-image: url('data:image/jpeg;base64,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');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            color: var(--theme-text-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .header-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(28, 44, 58, 0.7); /* Dark blue overlay */
+            z-index: 1;
+        }
+        .header-content {
+            position: relative;
+            z-index: 2;
+            padding: 20px;
+        }
+        .header-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .header-logo svg {
+            width: 40px;
+            height: 40px;
+            fill: var(--theme-text-light);
+        }
+        .header-logo-text h3 {
+            margin: 0;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: var(--theme-text-light);
+        }
+        .header-logo-text p {
+            margin: 0;
+            font-size: 0.9em;
+            text-align: left;
+        }
+        .header-title {
+            background-color: var(--theme-dark-blue);
+            padding: 10px 30px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .header-title h1 {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--theme-text-light);
+            text-transform: uppercase;
+        }
+        .header-subtitle {
+            background-color: var(--theme-primary-blue);
+            padding: 15px 40px;
+            display: inline-block;
+        }
+        .header-subtitle p {
+            margin: 0;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        /* --- Main Content Area --- */
+        .content-wrapper {
+            padding: 30px 40px;
+        }
+
+        h2 {
+            background-color: var(--theme-dark-blue);
+            color: var(--theme-text-light);
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 1.5em;
+            padding: 12px 20px;
+            margin: 50px -40px 20px -40px;
+            page-break-before: always;
+            page-break-after: avoid;
+        }
+        
+        h2:first-of-type {
+            margin-top: 0;
+            page-break-before: auto;
+        }
+
+        .course-tagline {
+            font-style: italic;
+            font-size: 1.1em;
+            color: #555;
+            margin: 0 0 20px 0;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--theme-border);
+            text-align: left;
+        }
+
+        p {
+            margin-bottom: 1em;
+            text-align: justify;
+        }
+
+        a {
+            color: var(--theme-primary-blue);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--theme-primary-hover);
+            text-decoration: underline;
+        }
+        
+        strong, b {
+             color: var(--theme-dark-blue);
+        }
+        
+        /* --- Table of Contents --- */
+        .toc {
+            background-color: var(--theme-content-bg);
+            border: 1px solid var(--theme-border);
+            padding: 20px 30px;
+            margin: 30px 0 40px 0;
+            border-radius: 5px;
+        }
+        .toc h3 {
+            margin-top: 0;
+            text-align: center;
+            font-size: 1.3em;
+            text-transform: uppercase;
+            color: var(--theme-dark-blue);
+        }
+        .toc ol {
+            list-style-type: none;
+            padding: 0;
+            columns: 2;
+            -webkit-columns: 2;
+            -moz-columns: 2;
+        }
+        .toc li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .toc li::before {
+            content: '✓';
+            color: var(--theme-primary-blue);
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        .toc a {
+            font-weight: 500;
+        }
+
+        /* --- Download Button --- */
+        .download-button-wrapper {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .download-button {
+            display: inline-block;
+            background-color: var(--theme-primary-blue);
+            color: var(--theme-text-light);
+            padding: 15px 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background-color 0.3s ease;
+        }
+        .download-button:hover {
+            background-color: var(--theme-primary-hover);
+            color: var(--theme-text-light);
+            text-decoration: none;
+        }
+
+        /* --- Footer --- */
+        .page-footer {
+            padding: 25px 40px;
+            background-color: var(--theme-primary-blue);
+            color: var(--theme-text-light);
+            text-align: center;
+            font-size: 0.9em;
+        }
+        .page-footer a {
+            color: var(--theme-text-light);
+            font-weight: bold;
+        }
+        .page-footer p {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        /* --- Print-Specific Styles --- */
+        @media print {
+            body {
+                background-color: #fff;
+                font-size: 10pt;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+            .download-button-wrapper {
+                display: none;
+            }
+            .page-header {
+                background-image: none !important;
+                background-color: var(--theme-bg-light);
+                height: auto;
+                padding: 20px;
+                text-align: left;
+                border-bottom: 3px solid var(--theme-dark-blue);
+            }
+            .page-header .header-overlay, .page-header .header-subtitle {
+                display: none;
+            }
+            .header-content {
+                padding: 0;
+            }
+            .header-logo svg {
+                fill: var(--theme-dark-blue);
+            }
+            .header-logo-text h3, .header-logo-text p, .header-title h1 {
+                color: var(--theme-dark-blue);
+            }
+            .header-title {
+                background-color: transparent;
+                padding: 0;
+                display: block;
+                text-align: left;
+            }
+            .header-title h1 {
+                font-size: 1.8em;
+            }
+            .toc ol {
+                columns: 1;
+            }
+            h2 {
+                background-color: var(--theme-dark-blue) !important;
+                color: var(--theme-text-light) !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+                margin: 40px 0 20px 0;
+                font-size: 14pt;
+            }
+            .page-footer {
+                background-color: var(--theme-border) !important;
+                color: var(--theme-text-dark) !important;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+                position: fixed;
+                bottom: 0;
+                width: 100%;
+                font-size: 8pt;
+            }
+            .page-footer a {
+                color: var(--theme-dark-blue);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- === HEADER === -->
+        <div class="page-header">
+            <div class="header-overlay"></div>
+            <div class="header-content">
+                <div class="header-logo">
+                    <!-- SVG Cube Icon from Flyer -->
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 0 L100 25 V75 L50 100 L0 75 V25 Z" fill-opacity="0.1"/>
+                        <path d="M0 25 L50 50 L100 25 M50 50 V100" stroke-width="5" stroke="currentColor" fill="none"/>
+                    </svg>
+                    <div class="header-logo-text">
+                        <h3>Adept Training Center</h3>
+                        <p>Building Growth With Expertise</p>
+                    </div>
+                </div>
+                <div class="header-title">
+                    <h1>Professional Career Courses</h1>
+                </div>
+                <div class="header-subtitle">
+                    <p>Year (2024 - 2025) Course Catalogue</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="download-button-wrapper">
+                <button class="download-button" onclick="window.print()">Download Catalogue as PDF</button>
+            </div>
+        
+            <p style="text-align: center; font-size: 1.1em; padding: 0 20px;">Welcome to <strong>Adept Training Center</strong>, Nairobi's premier destination for professional training. Our mission is to empower individuals and organizations with the cutting-edge skills required to thrive in today's dynamic global landscape. This catalogue details our comprehensive programs, each designed by industry experts for practical, impactful, and transformative learning.</p>
+
+            <!-- === TABLE OF CONTENTS === -->
+            <div class="toc">
+                <h3>Our Programs</h3>
+                <ol>
+                    <li><a href="#c1">Project Management</a></li>
+                    <li><a href="#c2">Monitoring & Evaluation</a></li>
+                    <li><a href="#c3">Agriculture Development</a></li>
+                    <li><a href="#c4">Data Management & Analysis</a></li>
+                    <li><a href="#c5">GIS & Remote Sensing</a></li>
+                    <li><a href="#c6">Computing & IT</a></li>
+                    <li><a href="#c7">Auditing</a></li>
+                    <li><a href="#c8">Banking & Finance</a></li>
+                    <li><a href="#c9">Leadership & Management</a></li>
+                    <li><a href="#c10">Humanitarian & Social Development</a></li>
+                    <li><a href="#c11">Procurement & Supply Chain</a></li>
+                    <li><a href="#c12">Management & Soft Skills</a></li>
+                    <li><a href="#c13">Climate Change & Sustainability</a></li>
+                    <li><a href="#c14">Human Resource Development</a></li>
+                    <li><a href="#c15">Gender, Youth & Development</a></li>
+                    <li><a href="#c16">Communication, PR & Customer Service</a></li>
+                    <li><a href="#c17">Health & Safety Awareness</a></li>
+                    <li><a href="#c18">Health Care Management</a></li>
+                    <li><a href="#c19">Safety & Dangerous Goods Handling</a></li>
+                    <li><a href="#c20">Strategic Planning & Institutional Development</a></li>
+                    <li><a href="#c21">Entrepreneurship & Innovation</a></li>
+                    <li><a href="#c22">Legal, Compliance & Regulatory Affairs</a></li>
+                    <li><a href="#c23">Transport & Infrastructure Planning</a></li>
+                    <li><a href="#c24">Education, Training & Pedagogy</a></li>
+                    <li><a href="#c25">Tourism & Hospitality</a></li>
+                    <li><a href="#c26">Microfinance & SACCO Management</a></li>
+                    <li><a href="#c27">Agricultural Extension & Agribusiness</a></li>
+                </ol>
+            </div>
+
+            <!-- === COURSE SECTIONS START === -->
+            
+            <div class="course-section" id="c1">
+                <h2>Project Management</h2>
+                <p class="course-tagline">Master the art of delivering projects on time and within scope.</p>
+                <p>In today's competitive business landscape, the ability to successfully manage projects from conception to completion is a skill that is more in demand than ever. This program provides a comprehensive framework for learning how to plan, execute, and complete projects successfully using global best practices and proven methodologies like those endorsed by the Project Management Institute (PMI).</p>
+                <p>Participants will master core competencies including project initiation, scope planning, scheduling, cost management, quality assurance, risk management, and stakeholder communication. We emphasize a hands-on approach, equipping you with the tools to navigate complexities, lead teams effectively, and ensure your projects deliver tangible value, on time and within budget. A formal qualification in project management can significantly enhance career prospects, with certified professionals earning substantially more than their non-certified counterparts.</p>
+            </div>
+
+            <div class="course-section" id="c2">
+                <h2>Monitoring & Evaluation</h2>
+                <p class="course-tagline">Measure success, improve performance.</p>
+                <p>In a world driven by data and results, the ability to effectively track project performance and measure impact is a fundamental requirement for success. This course empowers professionals to build robust expertise in tracking project performance and measuring impact through systematic data collection and analysis. It is essential for organizations seeking to make data-driven decisions and prove the value of their work to stakeholders and donors.</p>
+                <p>You will learn to design and implement M&E frameworks, develop key performance indicators (KPIs), analyze both quantitative and qualitative data, and communicate findings through insightful reports. The curriculum covers the entire M&E lifecycle, providing the skills to ensure resources are used efficiently, problems are identified early, and a culture of continuous learning is fostered within your organization.</p>
+            </div>
+
+            <div class="course-section" id="c3">
+                <h2>Agriculture Development</h2>
+                <p class="course-tagline">Empowering farmers, growing communities.</p>
+                <p>Agriculture remains the cornerstone of Kenya's economy and the primary source of livelihood for a majority of its population. This program is designed for professionals seeking to enhance agricultural productivity, sustainability, and rural development. It addresses critical challenges such as climate change, post-harvest losses, and access to markets, equipping participants with modern, sustainable practices.</p>
+                <p>The course covers key areas including climate-smart agriculture, sustainable farming practices, agribusiness and value addition, and the integration of modern technology. By bridging the gap between traditional knowledge and modern innovation, graduates will be positioned to lead in a sector fundamental to national food security and economic prosperity, embodying the principle of empowering farmers to grow entire communities.</p>
+            </div>
+
+            <div class="course-section" id="c4">
+                <h2>Data Management & Analysis</h2>
+                <p class="course-tagline">Turn data into actionable insights.</p>
+                <p>We are living in an era of unprecedented information growth, where the ability to manage and interpret data is a critical business imperative. This program is designed to develop strong skills in data collection, storage, processing, and interpretation using modern tools and techniques. It empowers professionals to harness the power of data, transforming raw information into strategic insights that drive efficiency and innovation.</p>
+                <p>Participants will gain hands-on experience with the entire data lifecycle, from collection and cleaning to analysis and visualization using industry-standard tools like Power BI, Tableau, and Excel. In a world where data-driven organizations consistently outperform their competitors, this course provides the foundational skills needed for high-demand roles like Data Analyst and Business Intelligence Developer.</p>
+            </div>
+            
+            <div class="course-section" id="c5">
+                <h2>GIS & Remote Sensing</h2>
+                <p class="course-tagline">See the world in layers, analyze with precision.</p>
+                <p>Geographic Information Systems (GIS) and Remote Sensing are revolutionary technologies that allow us to understand and analyze our world from a spatial perspective. This program teaches you how to apply these powerful tools for data analysis, spatial planning, environmental management, and much more. It is essential for professionals in urban planning, agriculture, disaster management, and environmental science.</p>
+                <p>You will learn to capture, store, and display geographic data, interpret satellite and drone imagery, and use industry-standard software like ArcGIS and QGIS to reveal patterns and trends. The ability to perform spatial analysis is a high-demand skill, enabling data-driven decisions that can shape a more sustainable and efficiently managed future.</p>
+            </div>
+
+            <div class="course-section" id="c6">
+                <h2>Computing & IT</h2>
+                <p class="course-tagline">Empowering digital transformation.</p>
+                <p>In a world defined by digital technology, robust skills in Computing & IT are the key to a thriving, future-proof career. This program provides a comprehensive exploration of essential IT skills, from hardware and software fundamentals to the critical, high-growth areas of cybersecurity and networking. It is designed to empower individuals to drive and support the digital transformation that is reshaping every industry.</p>
+                <p>The curriculum covers core IT support principles, network administration, and the essentials of cybersecurity—learning to identify threats and protect critical data. Given the massive global demand for IT professionals, particularly in cybersecurity, this course provides a direct pathway to stable, well-compensated, and in-demand careers.</p>
+            </div>
+            
+            <div class="course-section" id="c7">
+                <h2>Auditing</h2>
+                <p class="course-tagline">Ensure integrity through accurate auditing.</p>
+                <p>In the global economy, trust is the ultimate currency. Auditing is the profession that builds and maintains this trust, serving as the guardian of financial transparency and accountability. This program is designed to help you master auditing principles, risk assessment, and compliance to uphold the integrity of financial information. It is essential for anyone aspiring to a career in public accounting, internal audit, or forensic accounting.</p>
+                <p>Participants will gain a deep understanding of International Standards on Auditing (ISAs), practical risk assessment techniques, and the regulatory frameworks governing financial reporting. In an era of increasing complexity, skilled auditors are vital for preventing fraud, ensuring compliance, and providing the assurance needed for markets to function effectively.</p>
+            </div>
+
+            <div class="course-section" id="c8">
+                <h2>Banking & Finance</h2>
+                <p class="course-tagline">Finance skills for a stable future.</p>
+                <p>The banking and finance sector is the circulatory system of the economy, powering investment, trade, and growth. This course provides a comprehensive understanding of financial systems, banking operations, risk management, and investment strategies. It is designed for professionals seeking to build a stable and prosperous career in this dynamic and essential industry, especially in a fast-evolving FinTech hub like Kenya.</p>
+                <p>The curriculum covers the four pillars of finance: financial systems, banking operations, risk management, and investment strategies. You will gain the knowledge to navigate the intersection of traditional finance and new technology, preparing you for a wide range of roles from financial analyst to risk manager.</p>
+            </div>
+
+            <div class="course-section" id="c9">
+                <h2>Leadership & Management</h2>
+                <p class="course-tagline">Lead with purpose, manage with impact.</p>
+                <p>Effective leadership is the single greatest competitive advantage an organization can possess. While management ensures tasks are completed, true leadership inspires teams, navigates change, and drives success. This program is designed to build the critical leadership skills needed to excel in today's fast-paced world, moving beyond the mechanics of management to the art of influence.</p>
+                <p>You will learn to inspire teams through compelling communication, manage change with resilience, and drive organizational success through strategic thinking and effective decision-making. Given that poor management is the primary reason for employee disengagement, this course provides the essential skills to foster a positive, productive, and high-performing work culture.</p>
+            </div>
+            
+            <div class="course-section" id="c10">
+                <h2>Humanitarian & Social Development</h2>
+                <p class="course-tagline">Building resilient and inclusive communities.</p>
+                <p>In an era of complex global crises, the need for skilled professionals dedicated to humanitarian aid and social development is more critical than ever. This program equips you with the skills to design and manage interventions that promote human rights, respond to disasters, and drive lasting social change. It prepares you to work on the front lines of building a more just, equitable, and resilient world.</p>
+                <p>The curriculum covers the complete project cycle, from needs assessment and intervention design to implementation and monitoring. You will master human rights-based approaches and disaster response strategies, preparing you for an impactful career with NGOs, United Nations agencies, and government bodies dedicated to social progress.</p>
+            </div>
+
+            <div class="course-section" id="c11">
+                <h2>Procurement & Supply Chain</h2>
+                <p class="course-tagline">Streamline supply chains, maximize value.</p>
+                <p>The supply chain is the silent, beating heart of the global economy. In an era of constant disruption, the ability to manage procurement and logistics effectively has become a primary driver of business resilience and success. This program provides end-to-end mastery of the entire supply chain ecosystem, from strategic sourcing to final delivery.</p>
+                <p>Participants will learn to master procurement processes, logistics and distribution, and supply chain optimization using data and analytics. With supply chain resilience now a top priority for executives worldwide, this course provides a direct pathway to a high-demand career where you can deliver immediate and tangible value to any organization.</p>
+            </div>
+
+            <div class="course-section" id="c12">
+                <h2>Management & Soft Skills</h2>
+                <p class="course-tagline">Build confidence, lead with clarity.</p>
+                <p>In a world dominated by technology, the most valuable skills in the modern workplace have become profoundly human. This course is dedicated to enhancing the interpersonal, communication, and leadership skills that are vital for career success. While technical skills may get you an interview, these "soft" skills will secure your promotion and define your leadership potential.</p>
+                <p>You will master the art of active listening, persuasive communication, emotional intelligence, and effective collaboration. This program is designed to build the confidence to navigate any professional situation and the clarity to lead teams effectively, making you an indispensable asset in any role or industry.</p>
+            </div>
+
+            <div class="course-section" id="c13">
+                <h2>Climate Change & Sustainability</h2>
+                <p class="course-tagline">Innovate for a greener tomorrow.</p>
+                <p>The climate crisis is the defining issue of our time, demanding a new generation of leaders equipped with the knowledge to drive sustainable solutions. This program empowers you to explore and implement sustainable practices and climate adaptation strategies to combat global environmental challenges. It moves beyond awareness to build the practical skills needed to design and implement a greener future.</p>
+                <p>The curriculum focuses on the two pillars of climate action: sustainable practices (like renewable energy and circular economy) and climate adaptation and resilience. With the "green economy" being one of the fastest-growing sectors for employment, this course positions you at the forefront of the most important transition of our lifetime.</p>
+            </div>
+            
+            <div class="course-section" id="c14">
+                <h2>Human Resource Development</h2>
+                <p class="course-tagline">Develop people, drive growth.</p>
+                <p>An organization's most valuable asset is the collective skill and potential of its people. This course is for HR professionals seeking to strengthen their skills in recruitment, training, performance management, and employee engagement. It is designed to transform the HR function from an administrative role into a strategic driver of business value and growth.</p>
+                <p>You will learn to master the entire employee lifecycle, from building a talent pipeline and designing impactful training programs to implementing modern performance management systems that boost productivity. With research showing that engaged employees drive 23% higher profitability, this course equips you with the skills to make a direct impact on your organization's bottom line.</p>
+            </div>
+            
+            <div class="course-section" id="c15">
+                <h2>Gender, Youth & Development</h2>
+                <p class="course-tagline">Empowering voices, transforming lives.</p>
+                <p>True development is measured by the progress of all members of society. This program is designed to equip professionals with the skills to promote equality and youth empowerment through inclusive development frameworks. It focuses on ensuring that women and youth are not just beneficiaries of development, but are central to designing and leading it.</p>
+                <p>You will master critical tools like Gender Analysis and Gender and Social Inclusion (GESI) frameworks to ensure no one is left behind. The course covers gender mainstreaming, youth empowerment strategies, and advocacy for social change, preparing you for an impactful career addressing the root causes of inequality with NGOs and development partners.</p>
+            </div>
+            
+            <div class="course-section" id="c16">
+                <h2>Communication, PR & Customer Service</h2>
+                <p class="course-tagline">Connect, communicate, and captivate.</p>
+                <p>In today's hyper-connected world, an organization's reputation is its most valuable asset. This course teaches you how to manage public perception, engage audiences, and deliver excellent customer experiences. It is built on the three pillars of modern influence: strategic PR, masterful communication, and world-class customer service.</p>
+                <p>You will learn to shape a positive brand identity, communicate with clarity and confidence, and turn customer service into a powerful loyalty-building machine. With over 90% of consumers trusting online reviews, the skills to manage your organization's public-facing interactions are more critical than ever for sustainable success.</p>
+            </div>
+
+            <div class="course-section" id="c17">
+                <h2>Health & Safety Awareness</h2>
+                <p class="course-tagline">Stay safe, work smart.</p>
+                <p>A commitment to occupational health and safety is a direct investment in an organization's most valuable asset: its people. This program trains participants in essential health and safety practices to identify, mitigate, and prevent workplace hazards. It is designed to foster a genuine culture of safety that goes beyond mere compliance with Kenya's Occupational Safety and Health Act (OSHA).</p>
+                <p>The curriculum covers hazard identification, risk assessment, control measures, and emergency preparedness. By empowering employees with safety knowledge, organizations can reduce costs, increase productivity, and build a foundation of trust and morale. A safe workplace is a smart, efficient workplace.</p>
+            </div>
+
+            <div class="course-section" id="c18">
+                <h2>Health Care Management</h2>
+                <p class="course-tagline">Efficient care starts with strong leadership.</p>
+                <p>While skilled clinicians are on the front lines of care, highly competent managers are needed to ensure healthcare systems run efficiently and effectively. This program is designed for professionals seeking to gain knowledge in healthcare operations, policy, and service delivery improvement. It provides the skills to lead hospitals, clinics, and health programs, a critical need for achieving goals like Universal Health Coverage (UHC).</p>
+                <p>You will master healthcare operations management, health policy and governance, and strategies for improving the quality and safety of patient care. In a sector of growing complexity, this course prepares you for high-demand leadership roles that bridge the gap between clinical practice and business management.</p>
+            </div>
+            
+            <div class="course-section" id="c19">
+                <h2>Safety & Dangerous Goods Handling</h2>
+                <p class="course-tagline">Safety first in every move.</p>
+                <p>The transport of hazardous materials is fundamental to our economy but carries immense risks. This specialized course teaches the safe handling, transport, and compliance practices for dangerous goods, in line with international standards like IATA DGR and the IMDG Code. This training is a non-negotiable legal and moral requirement for anyone involved in the hazardous materials supply chain.</p>
+                <p>Participants will master the classification, packaging, labeling, and documentation of dangerous goods. The course is essential for freight forwarders, airline staff, logistics personnel, and SHE officers to prevent catastrophic accidents and ensure full compliance with regulatory bodies like the KCAA.</p>
+            </div>
+
+            <div class="course-section" id="c20">
+                <h2>Strategic Planning & Institutional Development</h2>
+                <p class="course-tagline">Plan strategically, grow sustainably.</p>
+                <p>Many organizations have great strategies that fail due to a gap in execution. This program teaches you to master both strategic thinking and the organizational development needed to bring those plans to life. It provides a holistic framework for driving long-term success by coupling a visionary plan with robust institutional capacity.</p>
+                <p>You will learn the tools of strategic analysis and planning, and crucially, the principles of change management, organizational strengthening, and leadership development needed to close the strategy-to-execution gap. This course is essential for any leader tasked with guiding their organization toward a sustainable and successful future.</p>
+            </div>
+
+            <div class="course-section" id="c21">
+                <h2>Entrepreneurship & Innovation</h2>
+                <p class="course-tagline">Ignite ideas, build futures.</p>
+                <p>Entrepreneurs are the lifeblood of progress and the primary creators of jobs. This dynamic course is designed to help you turn innovative ideas into impactful businesses. It provides the essential framework, tools, and mentorship needed to navigate the challenging startup landscape and build a business with a solid foundation.</p>
+                <p>You will learn to validate your ideas using Lean Startup methods, develop a robust business model and strategic plan, and master the business development skills needed to attract customers and scale your venture. This program is for every aspiring innovator who wants to transform a spark of an idea into a thriving enterprise.</p>
+            </div>
+
+            <div class="course-section" id="c22">
+                <h2>Legal, Compliance & Regulatory Affairs</h2>
+                <p class="course-tagline">Stay compliant, stay ahead.</p>
+                <p>In today's complex business environment, a deep understanding of the legal and regulatory landscape is a powerful strategic advantage. This course provides a comprehensive understanding of the frameworks and policies governing compliance across sectors. It is designed to transform compliance from a burdensome cost into a shield against risk and a tool for sustainable growth.</p>
+                <p>Participants will master the skills to build and manage effective compliance programs, conduct risk assessments, and navigate key regulations like Kenya's Data Protection Act. In an era where the cost of non-compliance is astronomical, this course provides the skills for high-demand roles like Compliance Officer and Risk Manager.</p>
+            </div>
+
+            <div class="course-section" id="c23">
+                <h2>Transport & Infrastructure Planning</h2>
+                <p class="course-tagline">Design systems that move the world.</p>
+                <p>Transport and infrastructure networks are the arteries of a modern economy, enabling growth, mobility, and social progress. This course is designed to develop the advanced planning and policy skills required for modern transport systems and sustainable infrastructure. It is essential for professionals tasked with designing the vital networks that underpin our daily lives.</p>
+                <p>You will learn the principles of integrated transport and urban planning, sustainable and smart transportation design, and the management of large-scale infrastructure projects. This program prepares you for an influential career shaping the physical foundation of a more prosperous and connected future.</p>
+            </div>
+
+            <div class="course-section" id="c24">
+                <h2>Education, Training & Pedagogy</h2>
+                <p class="course-tagline">Educate with impact, lead with vision.</p>
+                <p>Education is the most powerful force for human development, and the quality of an education system rests on the quality of its teachers. This course is designed to enhance teaching methodologies, curriculum design, and educational leadership for the modern era. It empowers educators not just to teach, but to inspire and lead a new generation.</p>
+                <p>You will master learner-centric approaches, strategic curriculum design aligned with frameworks like Kenya's CBC, and the visionary leadership skills needed to create a culture of excellence. This program is vital for teachers, corporate trainers, and school administrators dedicated to unlocking human potential.</p>
+            </div>
+
+            <div class="course-section" id="c25">
+                <h2>Tourism & Hospitality</h2>
+                <p class="course-tagline">Craft unforgettable experiences.</p>
+                <p>In a competitive global market, the true magic of tourism lies in the quality of the human experience. This program is designed to teach you how to deliver exceptional service and manage tourism and hospitality operations effectively. It empowers professionals to become the architects of the unforgettable moments that build reputations and win customer loyalty.</p>
+                <p>You will master the art of world-class customer service and the science of efficient hospitality operations, from front office management to food and beverage services. With the "experience economy" booming, this course provides a direct pathway to a dynamic career in a sector vital to Kenya's identity and economy.</p>
+            </div>
+
+            <div class="course-section" id="c26">
+                <h2>Microfinance & SACCO Management</h2>
+                <p class="course-tagline">Finance that empowers communities.</p>
+                <p>Microfinance Institutions (MFIs) and SACCOs are the bedrock of financial inclusion in Kenya, providing essential services to millions. This specialized course is designed to build skills in micro-lending, savings groups, and SACCO operations for effective community development. It addresses the unique challenge of balancing a social mission with financial sustainability.</p>
+                <p>You will master microfinance operations, SACCO management and governance under the SASRA framework, and community-based savings methodologies. This program prepares you for a deeply rewarding career at the heart of local economies, leading institutions that truly empower communities.</p>
+            </div>
+
+            <div class="course-section" id="c27">
+                <h2>Agricultural Extension & Agribusiness</h2>
+                <p class="course-tagline">From farm to market—grow with knowledge.</p>
+                <p>This program is designed to bridge the two critical gaps in modern agriculture: the knowledge gap between researchers and farmers, and the value gap between the farm gate and the market. It provides a holistic understanding of the entire agricultural value chain, empowering professionals to boost both productivity and profitability.</p>
+                <p>You will learn the art of effective agricultural extension to transfer knowledge to farmers, and the science of agribusiness management to reduce post-harvest losses and add value to farm products. This course is for anyone passionate about creating a more efficient, food-secure, and prosperous agricultural sector in Kenya.</p>
+            </div>
+
+            
+            <!-- === COURSE SECTIONS END === -->
+        </div>
+
+        <div class="page-footer">
+            <p><strong>Adept Elite Consulting Center | Building Growth With Expertise</strong></p>
+            <p>Phone: <a href="tel:+254722527682">+254 722 527 682</a> | Email: <a href="mailto:info@adepteliteconsulting.com">info@adepteliteconsulting.com</a> | Website: <a href="http://www.adepteliteconsulting.com" target="_blank">www.adepteliteconsulting.com</a></p>
+        </div>
+
+    </div>
+
+</body>
+</html>
